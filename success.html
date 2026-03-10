@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>出金申請完了</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="success-page">
+
+<div class="message-box">
+<h2>成功!</h2>
+<p>
+    出金のご依頼ありがとうございました<br>
+    <strong><span id="displayAmount"></span> JPY</strong> </p>
+
+<script>
+window.onload = function() {
+    // 保存した数字を取り出す
+    const amount = localStorage.getItem('withdrawalAmount');
+    
+    // もし数字があったら表示する
+    if (amount) {
+        document.getElementById('displayAmount').innerText = amount;
+    }
+};
+</script>
+
+
+お客様の照会ID 8323207。確認キャビネットのリンクはこの後、1時間で期限切れとなります。1時間経過後、出金をご希望の場合は、改めてクライアントキャビネットより出金リクエストを行ってください。
+</p>
+</div>
+
+<script>
+window.onload = function() {
+// 前のページから保存した金額を読み込む
+const amount = localStorage.getItem('withdrawalAmount');
+// IDが displayAmount の場所にその金額を流し込む
+document.getElementById('displayAmount').innerText = amount;
+};
+</script>
+
+
+<!DOCTYPE html>
+<html>
+        <a href="dashboard.html">ダッシュボードに戻る</a>
+    </div>
+</body>
+</html>
